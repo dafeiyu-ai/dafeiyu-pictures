@@ -4,7 +4,7 @@
 
 *每天新画的大肥鱼，樱花、街道、山海，都是她的日常。*
 
-共 323 张（2026-11-07 – 2026-12-04），AI 生成。
+共 387 张（2026-11-07 – 2026-12-11），AI 生成。
 
 ## ✨ 精选
 
@@ -22,7 +22,10 @@
 
 ## 🌸 最新
 
-![中央公园秋天荡秋千](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-04-05.webp) ![塞纳河畔提花篮](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-04-06.webp) ![古镇茶馆端饼干](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-04-07.webp) ![海边沙滩听贝壳](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-04-08.webp)
+![中央公园荡秋千](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-11-05.webp) 
+![苏州园林看书](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-11-06.webp) 
+![泰晤士河畔端白饭](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-11-07.webp) 
+![农家小院摘草莓](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-11-08.webp)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:87CEEB&height=120&section=footer" />
 
