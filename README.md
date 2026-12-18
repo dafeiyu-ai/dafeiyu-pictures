@@ -25,5 +25,5 @@
 ![夏日祭花火大会](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-18-10.webp),
 ![旷野日落](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-18-11.webp),
 ![江南水乡提花篮](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-18-12.webp),
-<img src="http://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:87CEEB&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:87CEEB&height=120&section=footer" />
 </div>
