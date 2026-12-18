@@ -4,7 +4,7 @@
 
 *每天新画的大肥鱼，樱花、街道、山海，都是她的日常。*
 
-共 387 张（2026-11-07 – 2026-12-11），AI 生成。
+共 476 张（2026-11-07 – 2026-12-18），AI 生成。
 
 ## ✨ 精选
 
@@ -21,12 +21,9 @@
 *🍁 秋日枫林*
 
 ## 🌸 最新
-
-![中央公园荡秋千](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-11-05.webp) 
-![苏州园林看书](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-11-06.webp) 
-![泰晤士河畔端白饭](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-11-07.webp) 
-![农家小院摘草莓](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-11-08.webp)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:87CEEB&height=120&section=footer" />
-
+![泰晤士河畔抱白饭碗](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-18-09.webp),
+![夏日祭花火大会](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-18-10.webp),
+![旷野日落](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-18-11.webp),
+![江南水乡提花篮](https://raw.githubusercontent.com/dafeiyu-ai/dafeiyu-pictures/main/2026-12/dafeiyu-2026-12-18-12.webp),
+<img src="http://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:87CEEB&height=120&section=footer" />
 </div>
